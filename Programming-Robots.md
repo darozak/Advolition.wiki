@@ -1,0 +1,1 @@
+Players program their robots by creating JavaScript classes that tell the robots how to respond to their environments.  Every program must have class definition the extends the Program class, a run function that accepts the myID, myData, and myAction variables, and an object declaration that establishes and unnamed instance of the class.
