@@ -1,0 +1,1 @@
+Players win Advolition by programming the robot that accumulates the most points over the course of the game.  Points are award to robots based on the value of the items they have in their possession at the end of the game.
