@@ -1,8 +1,14 @@
 Players program their robots by creating JavaScript classes that tell the robots how to respond to their environments.  Every program must have a class definition that extends the Program class, a run function that accepts a scan data object its an argument and returns an action object, and an object declaration that establishes and unnamed instance of the class.
 
 At a minimum, your JavaScript code must have the following elements structure to work in the game:
-```
-Add code example here.
+```javascript
+class MyProgram extends Program {
+    run(myData) {
+        var myAction = new Action();
+        return myAction;
+    }
+}
+new Target();
 ```
 
 [[myData]] is an object that contains the most current information about your robot and its environment. 
