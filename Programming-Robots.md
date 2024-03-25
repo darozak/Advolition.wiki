@@ -11,7 +11,7 @@ class MyProgram extends Program {
 new Target();
 ```
 
-[[myData]] is an object that contains the most current information about your robot and its environment. 
+The run function must accept an object that contains the most current information about your robot and its environment. It must also return an [[extension of the Action class | Action Classes]] that dictates the robot's next action.
 
 A robot can only perform one action at a time.  Different actions take different amounts of time to complete.  Whenever an action is complete, the game engine will execute the robot's run function and pass it the most current information about its environment via the myData object.
 
